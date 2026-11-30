@@ -1,13 +1,13 @@
 # Panther Parking
 
-COMP 3322 Software Engineering, Fall 2026. Team: **<team 1>**
+COMP 3322 Software Engineering, Fall 2026. Team: **<Team 1>**
 
 | Member | GitHub username | Story I own |
 | --- | --- | --- |
 | Bryce Anthony | BrycAnthony | Story 4 |
 | Tim Granderson | James-Granderson | Story 2 |
-| Aniyha Muse | | Story 3, Story 6 |
-| | | |
+| Aniyha Muse | | Story 3 |
+| Gee | | Story 6 |
 ## Set up your team repo (week 0, one member does steps 1-3)
 
 1. On the starter template page, click **Use this template -> Create a new repository**.
