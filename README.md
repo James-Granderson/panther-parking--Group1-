@@ -5,8 +5,8 @@ COMP 3322 Software Engineering, Fall 2026. Team: **<team name>**
 | Member | GitHub username | Story I own |
 | --- | --- | --- |
 | Bryce Anthony | BrycAnthony | TBD |
-| | | |
-| | | |
+| Tim Granderson | James-Granderson | Story 2 |
+| Aniyha Muse | | Story 3 |
 | | | |
 
 ## Set up your team repo (week 0, one member does steps 1-3)
